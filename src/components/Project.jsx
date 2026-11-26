@@ -28,9 +28,16 @@ const Project = () => {
             />
 
             <div className="relative p-6">
-              <h3 className="display-font text-2xl font-bold text-slate-100 transition-colors duration-300 group-hover:text-cyan-300">
-                {project.title}
-              </h3>
+              <div className="flex flex-wrap items-center gap-3">
+                <h3 className="display-font text-2xl font-bold text-slate-100 transition-colors duration-300 group-hover:text-cyan-300">
+                  {project.title}
+                </h3>
+                {project.featured && (
+                  <span className="rounded-full border border-amber-300/50 bg-amber-300/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-200">
+                   Play Store , App Store
+                  </span>
+                )}
+              </div>
               {project.organization && (
                 <p className="text-sm text-slate-400 mt-1">{project.organization}</p>
               )}

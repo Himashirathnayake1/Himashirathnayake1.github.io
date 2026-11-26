@@ -16,7 +16,7 @@ const Experience = () => {
             <div className="flex items-start gap-4">
               <div className="text-3xl text-amber-400 transition-transform duration-300 group-hover:scale-110"><FaBriefcase /></div>
               <div>
-                <h3 className="text-xl font-bold transition-colors duration-300 group-hover:text-cyan-300">Mobile Developer Intern — Shield Technologies (Pvt) Ltd</h3>
+                <h3 className="text-xl font-bold transition-colors duration-300 group-hover:text-cyan-300">Software Developer Intern — Shield Technologies (Pvt) Ltd</h3>
                 <p className="text-sm text-slate-400">2025</p>
                 <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
                   <li>Developed Flutter apps with responsive interfaces, dynamic theming, and Firebase integration.</li>
@@ -31,7 +31,7 @@ const Experience = () => {
             <div className="flex items-start gap-4">
               <div className="text-3xl text-amber-400 transition-transform duration-300 group-hover:scale-110"><FaBriefcase /></div>
               <div>
-                <h3 className="text-xl font-bold transition-colors duration-300 group-hover:text-cyan-300">Mobile Developer Intern — Ideacipher (Pvt) Ltd</h3>
+                <h3 className="text-xl font-bold transition-colors duration-300 group-hover:text-cyan-300">Software Developer Intern — Ideacipher (Pvt) Ltd</h3>
                 <p className="text-sm text-slate-400">2026</p>
                 <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
                   <li>Developed and maintained cross-platform Flutter applications integrated with REST APIs.</li>

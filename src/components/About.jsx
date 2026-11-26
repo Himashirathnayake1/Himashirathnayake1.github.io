@@ -1,36 +1,31 @@
 import React from 'react';
-import { FiZap, FiTrendingUp, FiEye, FiBookOpen, FiUsers } from 'react-icons/fi';
+import { FiCode, FiSmartphone, FiMic, FiDatabase } from 'react-icons/fi';
 import aboutimage from '../assets/about.jpg';
 import { useTheme } from '../context/ThemeContext';
 
 const About = () => {
   const { isDark } = useTheme();
 
-  const highlights = [
+  const services = [
     {
-      title: 'End-to-End Solutions',
-      description: 'Full-stack mindset across mobile, web, and AI applications',
-      icon: FiZap,
+      title: 'Web Development',
+      description: 'Building responsive websites and dashboards with modern technologies.',
+      icon: FiCode,
     },
     {
-      title: 'Performance & Scale',
-      description: 'Optimized architectures designed to handle real-world demands',
-      icon: FiTrendingUp,
+      title: 'Mobile App Development',
+      description: 'Creating cross-platform mobile applications with modern frameworks.',
+      icon: FiSmartphone,
     },
     {
-      title: 'User Experience First',
-      description: 'Clean interfaces and intuitive designs are non-negotiable',
-      icon: FiEye,
+      title: 'AI Integration',
+      description: 'Integrating AI capabilities into applications for enhanced functionality.',
+      icon: FiMic,
     },
     {
-      title: 'Continuous Learner',
-      description: 'Passionate about mastering emerging technologies and patterns',
-      icon: FiBookOpen,
-    },
-    {
-      title: 'Collaborative Builder',
-      description: 'Thrives in team environments with strong communication skills',
-      icon: FiUsers,
+      title: 'API & Backend Development',
+      description: 'Connecting applications through REST APIs, databases, and secure data flows.',
+      icon: FiDatabase,
     },
   ];
 
@@ -44,63 +39,46 @@ const About = () => {
 I am a Software Developer passionate about building cross-platform mobile, web, and AI-powered applications. I focus on creating clean, scalable, and user-friendly digital solutions with modern technologies. I enjoy solving real-world problems and continuously improving my development skills.
           </p>
 
-          {/* Visually Enhanced Highlights */}
-          <div className="mt-8 space-y-4">
-            {highlights.map((item, index) => {
-              const Icon = item.icon;
-              const gradients = [
-                'from-amber-400 to-amber-500',
-                'from-orange-400 to-amber-500',
-                'from-rose-400 to-orange-400',
-                'from-cyan-400 to-blue-500',
-                'from-blue-400 to-cyan-500',
-              ];
-              const bgGradient = gradients[index];
+          <div className="mt-8">
+            <h3 className={`display-font text-xl font-bold mb-4 ${isDark ? 'text-slate-100' : 'text-slate-900'}`}>
+              What I&apos;m Doing
+            </h3>
+            <div className="grid sm:grid-cols-2 gap-4">
+              {services.map((item) => {
+                const Icon = item.icon;
 
-              return (
-                <div
-                  key={item.title}
-                  className={`group relative pl-4 py-3 transition-all duration-300 cursor-pointer ${
-                    isDark ? 'hover:bg-slate-900/30' : 'hover:bg-slate-100/40'
-                  }`}
-                >
-                  {/* Gradient Left Accent Bar */}
-                  <div
-                    className={`absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b ${bgGradient} rounded-full transition-all duration-300 group-hover:w-1.5`}
-                  />
-
-                  {/* Number Badge */}
-                  <div className={`absolute -left-3 -top-2 w-6 h-6 rounded-full bg-gradient-to-r ${bgGradient} flex items-center justify-center text-xs font-bold text-white shadow-md`}>
-                    {index + 1}
-                  </div>
-
-                  <div className="flex items-start gap-3 pt-1">
-                    <Icon
-                      className={`mt-0.5 flex-shrink-0 transition-all duration-300 group-hover:scale-110 ${
-                        isDark ? 'text-amber-400' : 'text-amber-600'
-                      }`}
-                      size={22}
-                    />
-                    <div className="flex-1">
-                      <h4
-                        className={`font-semibold transition-colors duration-300 ${
-                          isDark ? 'text-slate-100' : 'text-slate-900'
+                return (
+                  <article
+                    key={item.title}
+                    className={`group rounded-xl border p-4 transition-all duration-300 hover:-translate-y-1 ${
+                      isDark
+                        ? 'border-slate-700 bg-slate-900/50 hover:border-cyan-400/60 hover:shadow-[0_16px_40px_rgba(34,211,238,0.10)]'
+                        : 'border-slate-200 bg-white/70 shadow-sm hover:border-cyan-500/50 hover:shadow-[0_16px_40px_rgba(14,116,144,0.10)]'
+                    }`}
+                  >
+                    <div className="flex items-start gap-3">
+                      <div
+                        className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border transition-all duration-300 group-hover:scale-105 ${
+                          isDark
+                            ? 'border-amber-400/30 bg-slate-950/40 text-amber-400'
+                            : 'border-amber-300/60 bg-amber-50 text-amber-600'
                         }`}
                       >
-                        {item.title}
-                      </h4>
-                      <p
-                        className={`text-sm leading-relaxed transition-colors duration-300 ${
-                          isDark ? 'text-slate-400' : 'text-slate-300'
-                        }`}
-                      >
-                        {item.description}
-                      </p>
+                        <Icon size={22} />
+                      </div>
+                      <div>
+                        <h4 className={`font-bold ${isDark ? 'text-slate-100' : 'text-slate-900'}`}>
+                          {item.title}
+                        </h4>
+                        <p className={`mt-1 text-sm leading-relaxed ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>
+                          {item.description}
+                        </p>
+                      </div>
                     </div>
-                  </div>
-                </div>
-              );
-            })}
+                  </article>
+                );
+              })}
+            </div>
           </div>
         </div>
 

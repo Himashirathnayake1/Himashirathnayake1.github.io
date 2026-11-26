@@ -15,32 +15,58 @@ import evslImg from '../assets/evsl.png';
 
 const projects = [
   {
-    title: 'Korean Master App',
+    title: 'Korean Master',
     slug: 'korean-master',
     image: KoreanImg,
     organization: 'Ideacipher (Pvt) Ltd',
+    featured: true,
     description:
-      'A Korean language-learning app with vocabulary practice, mini-games, REST API integration, and Firebase Analytics.',
-    stack: ['Flutter', 'REST APIs', 'Firebase Analytics'],
-    demoFile: '',
+      'A cross-platform Flutter app for Korean vocabulary learning and EPS-TOPIK preparation, with gamified lessons, listening and pronunciation practice, flashcards, progress tracking, and premium membership.',
+    stack: ['Flutter', 'Dart', 'Dio REST APIs', 'Firebase Analytics', 'Text-to-Speech', 'SharedPreferences', 'Local Notifications', 'Sandbox Payment'],
+    live: 'https://play.google.com/store/apps/details?id=com.education.koreanmaster&hl=en_IE',
+    liveLabel: 'Get it on Google Play',
+    demoFile: 'korean-demo.mp4',
     details: {
       about:
-        'Korean Master helps learners build Korean vocabulary through guided practice and mini-games. The app integrates REST APIs for learning content and Firebase Analytics for product insights.',
+        'Korean Master is a mobile-first Korean vocabulary and EPS-TOPIK preparation app. Learners browse books and paginated lessons, study words in short randomized game batches, then reinforce learning with pronunciation practice and flashcards. The app also supports accounts, progress and rewards, daily reminders, leaderboards, and premium membership.\n\nI contributed across the Flutter experience, REST API integration, authentication and local persistence, learning mechanics, notifications, and analytics.',
       features: [
-        'Korean vocabulary practice',
-        'Interactive learning mini-games',
-        'REST API integration',
-        'Firebase Analytics',
+        'Browse EPS-TOPIK books and progressively loaded lesson categories',
+        'Study up to four incomplete words per learning batch',
+        'Practice with randomized word-recognition, listening, and vocabulary quiz exercises',
+        'Hear Korean pronunciation with text-to-speech and current-word highlighting',
+        'Review saved vocabulary with category flashcards and mastery tracking',
+        'Earn points, manage hearts, unlock completed categories, and compare leaderboard rankings',
+        'Register and sign in with SMS OTP, with persisted sessions and account state',
+        'Explore premium plans, apply coupons, and submit payment information and proof',
+        'Schedule daily study reminders with timezone-aware local notifications',
+        'Track onboarding and learning events with Firebase Analytics',
+        'Handle connectivity changes, maintenance states, and forced app updates',
       ],
       technologies: [
-        { name: 'Mobile app', value: 'Flutter + Dart' },
-        { name: 'Content', value: 'REST APIs' },
-        { name: 'Analytics', value: 'Firebase Analytics' },
+        { name: 'Mobile development', value: 'Flutter, Dart, Material Design' },
+        { name: 'Responsive UI', value: 'flutter_screenutil, reusable widgets, adaptive layouts' },
+        { name: 'API integration', value: 'Dio, REST APIs, token interceptors, paginated loading' },
+        { name: 'Authentication', value: 'SMS/OTP flows, Pinput, session validation' },
+        { name: 'Local persistence', value: 'SharedPreferences for account, progress, and review state' },
+        { name: 'Speech and audio', value: 'flutter_tts, audioplayers' },
+        { name: 'Firebase', value: 'Firebase Core, Firebase Analytics' },
+        { name: 'Notifications', value: 'flutter_local_notifications, timezone' },
+        { name: 'Payments and uploads', value: 'Premium and coupon flows, file picker, Base64 uploads' },
+        { name: 'App reliability', value: 'connectivity_plus, lifecycle handling, update and maintenance checks' },
       ],
       userRoles: {
-        Learners: ['Practice Korean vocabulary', 'Use mini-games to reinforce learning'],
+        Learners: [
+          'Prepare for EPS-TOPIK with structured books and lessons',
+          'Practice vocabulary through games, listening, pronunciation, and flashcards',
+          'Track progress, points, category mastery, and leaderboard rank',
+          'Manage account, reminders, and premium membership',
+        ],
       },
-      objectives: ['Make Korean vocabulary practice more engaging', 'Support continued learning through interactive exercises'],
+      objectives: [
+        'Make practical Korean vocabulary and EPS-TOPIK study engaging and repeatable',
+        'Reinforce word recognition through listening, speaking, quizzes, and spaced review',
+        'Build a reliable learning experience with saved progress, reminders, and clear feedback',
+      ],
     },
   },
   {
@@ -50,14 +76,15 @@ const projects = [
     organization: 'Ideacipher (Pvt) Ltd',
     description:
       'A language-shadowing app that loads YouTube videos and extracts auto-generated captions or subtitles for synchronized speaking practice.',
-    stack: ['Flutter', 'YouTube captions', 'Text-to-Speech'],
-    demoFile: '',
+    stack: ['Flutter', 'YouTube captions', 'Text-to-Speech','WebView', 'YouTube Explode Dart', 'Google Translation', 'Shared Preferences'],
+    demoFile: 'shadowing-demo.mp4',
     details: {
       about:
         'The Shadowing App helps language learners practice by loading YouTube videos and extracting either auto-generated captions or subtitles. It displays transcript lines synchronized with playback and supports translation, text-to-speech, and bookmarking.',
       features: [
         'Load YouTube videos for language practice',
         'Extract auto-generated captions or subtitles',
+        'Support to many languages for translation',
         'Display synchronized transcript lines',
         'Translate transcript text',
         'Listen with text-to-speech',
@@ -65,6 +92,10 @@ const projects = [
       ],
       technologies: [
         { name: 'Mobile app', value: 'Flutter' },
+        { name: 'WebView', value: 'WebView' },
+        { name: 'Video Processing', value: 'YouTube Explode Dart' },
+        { name: 'Translation', value: 'Google Translation' },
+        { name: 'Storage', value: 'Shared Preferences' },
         { name: 'Captions', value: 'YouTube captions and subtitles' },
         { name: 'Speech', value: 'Text-to-Speech' },
       ],
@@ -119,7 +150,7 @@ const projects = [
     description:
       'A Flutter conversation-practice app using Agora RTC for live voice and Deepgram for speech processing.',
     stack: ['Flutter', 'Agora RTC', 'Deepgram', 'Gemini LLM'],
-    demoFile: '',
+    demoFile: 'conversation-demo.mp4',
     details: {
       about:
         'The Conversation Practice App provides a voice-first environment for language learners to practice speaking. Its real-time voice and speech-processing integrations support interactive AI-driven conversations.',
@@ -229,7 +260,7 @@ const projects = [
     description:
       'A multi-vendor e-commerce mobile application built with Flutter and Firebase.',
     stack: ['Flutter', 'Firebase'],
-    demoFile: '',
+    demoFile: 'sales-demo.mp4',
     details: {
       about:
         'Sales Partner is a multi-vendor e-commerce mobile application developed for Pegas (Pvt) Ltd using Flutter and Firebase.',
@@ -257,7 +288,7 @@ const projects = [
       'A responsive company website with dynamic service, product, and project pages, plus a Firebase-backed admin workspace.',
     stack: ['Next.js 14', 'React', 'Firebase', 'Cloudinary'],
     live: 'https://tech5.online/',
-    demoFile: '',
+    demoFile: 'tech5-demo.mp4',
     details: {
       about:
         'Tech5 Solutions is a responsive company website built with the Next.js App Router. It includes dynamic service, product, and project pages, plus a Firebase-backed admin workspace for managing content and customer inquiries.',

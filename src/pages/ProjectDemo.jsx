@@ -29,6 +29,17 @@ const ProjectDemo = () => {
         <section className="bg-slate-800 rounded-lg p-4">
           <p className="text-slate-300 mb-4">{project.description}</p>
 
+          {project.live && (
+            <a
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex rounded-lg bg-gradient-to-r from-amber-400 to-cyan-400 px-4 py-2 font-semibold text-slate-900 transition-transform hover:-translate-y-0.5 mb-4"
+            >
+              {project.liveLabel || 'View live project'}
+            </a>
+          )}
+
           {project.demoFile ? (
             <div className="w-full aspect-video rounded overflow-hidden bg-black mb-4">
               <video controls className="w-full h-full object-contain">
@@ -84,9 +95,9 @@ const ProjectDemo = () => {
                     <h4 className="font-bold text-lg">Technologies</h4>
                     <ul className="mt-3 space-y-2 text-slate-300">
                       {project.details.technologies.map((t) => (
-                        <li key={t.name} className="flex justify-between border-b border-slate-700 pb-1">
+                        <li key={t.name} className="flex flex-col gap-1 border-b border-slate-700 pb-1 sm:flex-row sm:justify-between sm:gap-4">
                           <span>{t.name}</span>
-                          <strong className="text-slate-100">{t.value}</strong>
+                          <strong className="text-slate-100 sm:text-right">{t.value}</strong>
                         </li>
                       ))}
                     </ul>
