@@ -13,7 +13,6 @@ const Navbar = () => {
   const navItems = useMemo(
     () => [
       { label: 'Home', href: '#hero' },
-      { label: 'Skills', href: '#skills' },
       { label: 'About', href: '#about' },
       { label: 'Projects', href: '#project' },
       { label: 'Contact', href: '#contact' },

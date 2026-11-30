@@ -10,7 +10,7 @@ const Contact = () => {
             Let us Build Something Great
           </h2>
           <p className="text-slate-300 mt-3 max-w-2xl mx-auto">
-            Open to internship and junior opportunities in software engineering, mobile development, and
+            Open to junior opportunities in software engineering, mobile development, and
             frontend product teams.
           </p>
         </div>

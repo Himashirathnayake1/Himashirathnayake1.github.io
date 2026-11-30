@@ -6,7 +6,6 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { ThemeProvider, useTheme } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import Skills from './components/Skills';
 import About from './components/About';
 import Experience from './components/Experience';
 import Education from './components/Education';
@@ -30,7 +29,7 @@ function AppContent() {
 
   const MainPage = () => (
     <div 
-      className="relative overflow-x-hidden transition-colors duration-300"
+      className="relative overflow-x-clip transition-colors duration-300"
       style={{
         
         backgroundSize: 'cover',
@@ -44,7 +43,6 @@ function AppContent() {
       <Navbar />
       <Hero />
       <About />
-      <Skills />
       <Experience />
       <Education />
       <Project />
