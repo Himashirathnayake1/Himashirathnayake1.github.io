@@ -80,7 +80,7 @@ const Footer = () => {
                 <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full border ${iconStyle}`}>
                   <Icon size={20} aria-hidden="true" />
                 </span>
-                <span className={label.includes('@') ? 'break-all sm:break-normal' : ''}>
+                <span className="min-w-0 break-all">
                   {label}
                 </span>
               </a>

@@ -18,10 +18,10 @@ const Contact = () => {
         <div className="grid lg:grid-cols-5 gap-6 mt-8">
           <div className="lg:col-span-2 rounded-2xl border border-slate-700 bg-slate-900/50 p-6">
             <h3 className="display-font text-2xl text-slate-100 font-bold">Quick Contact</h3>
-            <div className="mt-4 space-y-3 text-slate-300">
+            <div className="mt-4 min-w-0 space-y-3 text-slate-300">
               <p>
                 Email:{' '}
-                <a href="mailto:himashirathnayake182@gmail.com" className="text-cyan-300 hover:underline">
+                <a href="mailto:himashirathnayake182@gmail.com" className="break-all text-cyan-300 hover:underline">
                   himashirathnayake182@gmail.com
                 </a>
               </p>

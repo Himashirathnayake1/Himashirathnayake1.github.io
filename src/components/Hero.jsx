@@ -92,7 +92,7 @@ const Hero = () => {
         }
 
         stage.querySelectorAll('.hero-tech-enter').forEach((element, index) => {
-          const revealStart = 0.1 + index * 0.045;
+          const revealStart = 0.1 + index * 0.03;
           const rawProgress = clampProgress((progress - revealStart) / 0.05);
           const revealProgress = rawProgress * rawProgress * (3 - 2 * rawProgress);
           const side = index % 2 === 0 ? 1 : -1;

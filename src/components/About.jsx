@@ -31,9 +31,10 @@ const About = () => {
   return (
     <section className="mx-auto my-10 max-w-[1200px] px-4" id="about">
       <div className="p-6 md:p-10">
-        <div className="text-center" data-aos="fade-up">
+        <div className="text-center">
           <h2
             className="display-font mt-3 text-3xl font-bold primary-color md:text-5xl"
+            data-aos="fade-up"
           >
             About Me
           </h2>
@@ -41,6 +42,8 @@ const About = () => {
             className={`mx-auto mt-5 max-w-5xl text-base leading-relaxed lg:text-lg ${
               isDark ? 'text-slate-300' : 'text-slate-600'
             }`}
+            data-aos="fade-up"
+            data-aos-delay="100"
           >
             I am a Software Developer passionate about building cross-platform mobile, web, and
             AI-powered applications. I focus on creating clean, scalable, and user-friendly digital
@@ -51,11 +54,15 @@ const About = () => {
           <div className="mt-7 sm:mt-9">
             <h3
               className={`display-font mb-1 text-xl font-bold sm:text-2xl ${isDark ? 'text-slate-100' : 'text-slate-900'}`}
+              data-aos="fade-up"
+              data-aos-delay="200"
             >
               What I&apos;m Doing
             </h3>
             <p
               className={`mb-5 text-sm sm:text-base ${isDark ? 'text-slate-400' : 'text-slate-500'}`}
+              data-aos="fade-up"
+              data-aos-delay="250"
             >
               How I build and deliver
             </p>
@@ -71,6 +78,8 @@ const About = () => {
                         ? 'border-slate-700 bg-slate-900/50 hover:border-cyan-400/60 hover:shadow-[0_16px_40px_rgba(34,211,238,0.10)]'
                         : 'border-slate-200 bg-white/70 shadow-sm hover:border-cyan-500/50 hover:shadow-[0_16px_40px_rgba(14,116,144,0.10)]'
                     }`}
+                    data-aos="fade-up"
+                    data-aos-delay={300 + index * 100}
                   >
                     <div className="flex items-start gap-3">
                       <div

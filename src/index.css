@@ -347,6 +347,7 @@ html:not(.dark) .hero-tech-label {
 
 @media (max-width: 480px) {
   .hero-tech-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 0.4rem 0.3rem;
   }
 

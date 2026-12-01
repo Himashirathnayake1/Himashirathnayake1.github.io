@@ -33,13 +33,15 @@ const Experience = () => {
       }`}
       id="experience"
     >
-      <div className="mx-auto max-w-[1200px] px-4" data-aos="fade-up">
-        <p className={`text-xs uppercase tracking-[0.2em] ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>
-          Career
-        </p>
-        <h2 className={`display-font mt-2 text-3xl font-bold md:text-4xl ${isDark ? 'text-slate-100' : 'text-slate-900'}`}>
-          Work Experience
-        </h2>
+      <div className="mx-auto max-w-[1200px] px-4">
+        <div data-aos="fade-up">
+          <p className={`text-xs uppercase tracking-[0.2em] ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>
+            Career
+          </p>
+          <h2 className={`display-font mt-2 text-3xl font-bold md:text-4xl ${isDark ? 'text-slate-100' : 'text-slate-900'}`}>
+            Work Experience
+          </h2>
+        </div>
 
         <div className="mt-6 space-y-6">
           {experiences.map((experience, index) => (
@@ -52,6 +54,8 @@ const Experience = () => {
                   : 'border-slate-200 bg-white/90 hover:border-cyan-500/50 hover:shadow-[0_18px_45px_rgba(14,116,144,0.12)]'
               }`}
               key={experience.title}
+              data-aos="fade-up"
+              data-aos-delay={index * 150}
             >
               <div className="flex items-start gap-4">
                 <FaBriefcase className="mt-1 shrink-0 text-2xl text-amber-400 transition-transform duration-300 group-hover:scale-110" />
